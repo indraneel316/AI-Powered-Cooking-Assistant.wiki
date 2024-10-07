@@ -2,7 +2,7 @@ Project wiki doc
 
 <br class="Apple-interchange-newline">
 Project 1 Criteria :
-Part 1 Static - HTML Page content.
+Part 1 Static - HTML Page content, Design with CSS, JavaScript + Bootstrap
 Below are screenshots of desktop view of our hosted website
 <br class="Apple-interchange-newline">
 
@@ -14,7 +14,6 @@ Below are screenshots of desktop view of our hosted website
 
 <br class="Apple-interchange-newline">
 
-Part 1 Static - Design with CSS, JavaScript + Bootstrap
 
 Mobile view screenshots :
 <img width="468" alt="HTML Page Mobile View - Part 2" src="https://github.com/user-attachments/assets/4c92fad1-e9d4-4c91-93ac-a6e0effb7ef3">
