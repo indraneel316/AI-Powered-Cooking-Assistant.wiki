@@ -1,5 +1,62 @@
-Welcome to the project_1_part_2 wiki!
-<img width="1279" alt="Code - Setup" src="https://github.com/user-attachments/assets/0b2a924d-7693-4084-959b-e707d70a6c3a">
+Project wiki doc
+
+<br class="Apple-interchange-newline">
+Project 1 Criteria :
+Part 1 Static - HTML Page content.
+Below are screenshots of desktop view of our hosted website
+<br class="Apple-interchange-newline">
+
+<img width="1276" alt="SignIn Page" src="https://github.com/user-attachments/assets/f09bd1df-4c40-47ba-80c3-a7a8880bc969">
+<img width="1280" alt="Product Page" src="https://github.com/user-attachments/assets/d2c1de93-dac9-4b8f-94df-3ffbf7e79c61">
+<img width="1280" alt="Home Page " src="https://github.com/user-attachments/assets/9cdc13e2-b0db-4dbe-bfbe-c701bf02b2fe">
+<img width="1280" alt="Contact Page" src="https://github.com/user-attachments/assets/eba0b24e-71cd-47ad-9e0c-2af6464956f3">
+<img width="1275" alt="About Page" src="https://github.com/user-attachments/assets/e21641f8-49ed-4794-b647-5c5bf3af9a06">
+
+<br class="Apple-interchange-newline">
+
+Part 1 Static - Design with CSS, JavaScript + Bootstrap
+
+Mobile view screenshots :
+<img width="468" alt="HTML Page Mobile View - Part 2" src="https://github.com/user-attachments/assets/4c92fad1-e9d4-4c91-93ac-a6e0effb7ef3">
+
+(need to add more ss here)
+<br class="Apple-interchange-newline">
+
+Part 2- 
+Docker Commands :
+
+FrontEnd :
+Step 1: Build docker Image:  docker build -t indraneel123456/food-recognition-frontend:latest .
+Step 2: Tag Docker Image : docker tag indraneel123456/food-recognition-frontend:latest indraneel123456/food-recognition-frontend:v1.0
+Step 3: Create a remote dockerhub repo called indraneel123456/food-recognition-frontend
+Step 4 : Push The docker image to remote repo : docker push indraneel123456/food-recognition-frontend:latest
+Step 5 : In EC2 Terminal, Pull The Docker Image : docker pull indraneel123456/food-recognition-frontend:latest
+Step 6: Run The Docker Container : docker run -d -p 3000:3000 --name food-recognition-frontend indraneel123456/food-recognition-frontend:latest
+
+
+Backend :
+Step 1: Build docker Image: docker build -t indraneel123456/food-recognition-app:latest .
+Step 2: Tag Docker Image : docker tag indraneel123456/food-recognition-app:latest indraneel123456/food-recognition-app:v1.0
+Step 3: Create a remote dockerhub repo called indraneel123456/food-recognition-app
+Step 4 : Push The docker image to remote repo : docker push indraneel123456/food-recognition-app:latest
+Step 5 : In EC2 Terminal Pull The Docker Image : docker pull indraneel123456/food-recognition-app:latest
+Step 6: Run The Docker Container : docker run -d -p 5000:5000 --name food-recognition-backend indraneel123456/food-recognition-app:latest
+
+EC2 Commands For Setting Up Docker :
+Login To your Instance in your terminal: ssh -i "project1_part_2.pem" [ec2-user@ec2-3-131-213-236.us-east-2.compute.amazonaws.com](mailto:ec2-user@ec2-3-131-213-236.us-east-2.compute.amazonaws.com)
+
+
+Step 2: EC2 System Updates: sudo yum update -y
+Step 3 : Install Docker On EC2: sudo amazon-linux-extras install docker
+Step 4: Start the Docker Service : sudo service docker start
+Step 5: Add ec2 to user to docker group : sudo usermod -aG docker ec2-user
+Step 6: exit
+Step 7: Log Back In (Step:1)
+Step 8: Login  to your Docker Account : docker login
+Step 9: Pull Both frontend and backend images ( Step 5 in Docker Commands)
+Step 10: Run both frontend and backend images (Step 6 in Docker Commands)
+
+<img width="1279" alt="Docker_File" src="https://github.com/user-attachments/assets/0b2a924d-7693-4084-959b-e707d70a6c3a">
 
 
 <img width="1277" alt="Docker Hub Repositories - Part 2" src="https://github.com/user-attachments/assets/f388d36f-f367-4d2d-b601-45d36bc95845">
@@ -18,4 +75,7 @@ Welcome to the project_1_part_2 wiki!
 
 <img width="1280" alt="HTML Page Desktop View - Part 2 " src="https://github.com/user-attachments/assets/2b9e9a80-6769-48ad-9844-260ee5e29d35">
 
-<img width="468" alt="HTML Page Mobile View - Part 2" src="https://github.com/user-attachments/assets/4c92fad1-e9d4-4c91-93ac-a6e0effb7ef3">
+Youtube video link
+Special issue 1 and 2 pdf
+
+
