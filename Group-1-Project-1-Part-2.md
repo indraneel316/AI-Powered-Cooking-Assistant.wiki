@@ -16,8 +16,8 @@ This project includes both frontend and backend components for a food recognitio
    - [Docker Screenshots](#docker-screenshots)
    - [EC2 Screenshots](#ec2-screenshots)
 6. [Video Tutorial](#video-tutorial)
-7. Special Issue 1
-8. Special Issue 2
+7. [Special Issue 1]
+8. [Special Issue 2]
 
 
 ---
