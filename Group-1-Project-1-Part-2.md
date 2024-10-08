@@ -58,7 +58,7 @@ Step 6: Run The Docker Container : docker run -d -p 5000:5000 --name food-recogn
 
 EC2 Commands For Setting Up Docker :
 <br class="Apple-interchange-newline">
-Login To your Instance in your terminal: ssh -i "project1_part_2.pem" [ec2-user@ec2-3-131-213-236.us-east-2.compute.amazonaws.com](mailto:ec2-user@ec2-3-131-213-236.us-east-2.compute.amazonaws.com)
+Step 1: Login To your Instance in your terminal: ssh -i "project1_part_2.pem" [ec2-user@ec2-3-131-213-236.us-east-2.compute.amazonaws.com](mailto:ec2-user@ec2-3-131-213-236.us-east-2.compute.amazonaws.com)
 <br class="Apple-interchange-newline">
 
 Step 2: EC2 System Updates: sudo yum update -y
