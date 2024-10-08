@@ -169,4 +169,12 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
 
 ---
 
+## **Special Issue 1**
+
+---
+
+## **Special Issue 2**
+
+
+
 [Return to Top](#project-1-food-recognition-system)
