@@ -22,15 +22,22 @@ Mobile view screenshots :
 <br class="Apple-interchange-newline">
 
 Part 2- 
+<br class="Apple-interchange-newline">
 Docker Commands :
-
+<br class="Apple-interchange-newline">
 FrontEnd :
 Step 1: Build docker Image:  docker build -t indraneel123456/food-recognition-frontend:latest .
+<br class="Apple-interchange-newline">
 Step 2: Tag Docker Image : docker tag indraneel123456/food-recognition-frontend:latest indraneel123456/food-recognition-frontend:v1.0
+<br class="Apple-interchange-newline">
 Step 3: Create a remote dockerhub repo called indraneel123456/food-recognition-frontend
+<br class="Apple-interchange-newline">
 Step 4 : Push The docker image to remote repo : docker push indraneel123456/food-recognition-frontend:latest
+<br class="Apple-interchange-newline">
 Step 5 : In EC2 Terminal, Pull The Docker Image : docker pull indraneel123456/food-recognition-frontend:latest
+<br class="Apple-interchange-newline">
 Step 6: Run The Docker Container : docker run -d -p 3000:3000 --name food-recognition-frontend indraneel123456/food-recognition-frontend:latest
+<br class="Apple-interchange-newline">
 
 
 Backend :
