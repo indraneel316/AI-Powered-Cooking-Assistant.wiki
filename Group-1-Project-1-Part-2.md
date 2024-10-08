@@ -171,9 +171,15 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
 
 ## **Special Issue 1**
 
+[Download the PDF](https://github.com/indraneel316/project_1_part_2/issues/3#issue-2572384362)
+
 ---
 
 ## **Special Issue 2**
+
+[Download the PDF](https://github.com/indraneel316/project_1_part_2/issues/3#issue-2572384362)
+
+---
 
 
 
