@@ -16,6 +16,9 @@ This project includes both frontend and backend components for a food recognitio
    - [Docker Screenshots](#docker-screenshots)
    - [EC2 Screenshots](#ec2-screenshots)
 6. [Video Tutorial](#video-tutorial)
+7. Special Issue 1
+8. Special Issue 2
+
 
 ---
 
@@ -171,13 +174,13 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
 
 ## **Special Issue 1**
 
-[Download the PDF](https://github.com/indraneel316/project_1_part_2/issues/3#issue-2572384362)
+[Special_Issue_1.pdf](https://github.com/user-attachments/files/17290008/Special_Issue_1.pdf)
 
 ---
 
 ## **Special Issue 2**
 
-[Download the PDF](https://github.com/indraneel316/project_1_part_2/issues/4#issue-2572386838)
+[Special_Issue_2.pdf](https://github.com/user-attachments/files/17290042/Special_Issue_2.pdf)
 
 ---
 
