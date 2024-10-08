@@ -16,9 +16,10 @@ Below are screenshots of desktop view of our hosted website
 
 
 Mobile view screenshots :
+<br class="Apple-interchange-newline">
 <img width="468" alt="HTML Page Mobile View - Part 2" src="https://github.com/user-attachments/assets/4c92fad1-e9d4-4c91-93ac-a6e0effb7ef3">
 
-(need to add more ss here)
+
 <br class="Apple-interchange-newline">
 
 Part 2- 
