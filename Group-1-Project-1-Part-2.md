@@ -1,9 +1,9 @@
-# Project 1: Food Recognition System
+# **Project 1: Food Recognition System**
 
-## Overview
+## **Overview**
 This project includes both frontend and backend components for a food recognition system. The frontend is developed using HTML, CSS, JavaScript, and Bootstrap, while the backend handles data processing. Docker is used to containerize both frontend and backend, and the project is hosted on an EC2 instance.
 
-## Table of Contents
+## **Table of Contents**
 1. [Frontend](#frontend)
 2. [Backend](#backend)
 3. [Docker Commands](#docker-commands)
@@ -15,12 +15,13 @@ This project includes both frontend and backend components for a food recognitio
    - [Mobile Views](#mobile-views)
    - [Docker Screenshots](#docker-screenshots)
    - [EC2 Screenshots](#ec2-screenshots)
+6. [Video Tutorial](#video-tutorial)
 
 ---
 
-## Frontend
+## **Frontend**
 
-### Part 1: Static Website
+### **Part 1: Static Website**
 The frontend is built using HTML, CSS, JavaScript, and Bootstrap. It includes the following key pages:
 - SignIn Page
 - Product Page
@@ -32,18 +33,18 @@ The frontend is built using HTML, CSS, JavaScript, and Bootstrap. It includes th
 
 ---
 
-## Backend
+## **Backend**
 
-### Part 2: Backend Application
+### **Part 2: Backend Application**
 The backend service handles requests and data processing for the food recognition system. It includes REST APIs, managed and containerized using Docker.
 
 [Go to Docker Commands](#docker-commands)
 
 ---
 
-## Docker Commands
+## **Docker Commands**
 
-### Frontend Docker Commands
+### **Frontend Docker Commands**
 Follow these steps to set up and run the frontend:
 
 1. Build Docker Image:
@@ -64,7 +65,7 @@ Follow these steps to set up and run the frontend:
 6. Run Docker Container:
    docker run -d -p 3000:3000 --name food-recognition-frontend indraneel123456/food-recognition-frontend:latest
 
-### Backend Docker Commands
+### **Backend Docker Commands**
 Follow these steps to set up and run the backend:
 
 1. Build Docker Image:
@@ -87,7 +88,7 @@ Follow these steps to set up and run the backend:
 
 ---
 
-## EC2 Setup
+## **EC2 Setup**
 
 Follow these steps to set up and configure your EC2 instance for running Docker containers:
 
@@ -108,7 +109,7 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
 
 6. **Re-login to EC2 instance** and then pull both frontend and backend Docker images. After that, run them using the above Docker commands.
 
-### EC2 Screenshots
+### **EC2 Screenshots**
 
 - **EC2 Properties Page**  
   ![EC2 Properties](https://github.com/user-attachments/assets/43ae0242-4333-4bc1-bb20-06511cfe26e6)
@@ -124,9 +125,9 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
 
 ---
 
-## Screenshots
+## **Screenshots**
 
-### Desktop Views
+### **Desktop Views**
 
 - **SignIn Page**  
   ![SignIn Page](https://github.com/user-attachments/assets/f09bd1df-4c40-47ba-80c3-a7a8880bc969)
@@ -143,12 +144,12 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
 - **About Page**  
   ![About Page](https://github.com/user-attachments/assets/e21641f8-49ed-4794-b647-5c5bf3af9a06)
 
-### Mobile Views
+### **Mobile Views**
 
 - **Mobile View**  
   ![Mobile View](https://github.com/user-attachments/assets/4c92fad1-e9d4-4c91-93ac-a6e0effb7ef3)
 
-### Docker Screenshots
+### **Docker Screenshots**
 
 - **Docker Hub Repositories**  
   ![Docker Hub Repositories](https://github.com/user-attachments/assets/f388d36f-f367-4d2d-b601-45d36bc95845)
@@ -158,6 +159,13 @@ Follow these steps to set up and configure your EC2 instance for running Docker 
 
 - **Docker Hub Tag Information (Backend)**  
   ![Backend Docker Tag](https://github.com/user-attachments/assets/015c0eff-5029-4e40-9f5b-8c4927b647f2)
+
+---
+
+## **Video Tutorial**
+
+
+[![Watch the video](https://img.youtube.com/vi/9zMAo-_ckSc/maxresdefault.jpg)](https://www.youtube.com/watch?v=9zMAo-_ckSc)
 
 ---
 
