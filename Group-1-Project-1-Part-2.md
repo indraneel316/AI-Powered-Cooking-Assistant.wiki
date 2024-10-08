@@ -26,6 +26,7 @@ Part 2-
 Docker Commands :
 <br class="Apple-interchange-newline">
 FrontEnd :
+<br class="Apple-interchange-newline">
 Step 1: Build docker Image:  docker build -t indraneel123456/food-recognition-frontend:latest .
 <br class="Apple-interchange-newline">
 Step 2: Tag Docker Image : docker tag indraneel123456/food-recognition-frontend:latest indraneel123456/food-recognition-frontend:v1.0
@@ -41,26 +42,43 @@ Step 6: Run The Docker Container : docker run -d -p 3000:3000 --name food-recogn
 
 
 Backend :
+<br class="Apple-interchange-newline">
 Step 1: Build docker Image: docker build -t indraneel123456/food-recognition-app:latest .
+<br class="Apple-interchange-newline">
 Step 2: Tag Docker Image : docker tag indraneel123456/food-recognition-app:latest indraneel123456/food-recognition-app:v1.0
+<br class="Apple-interchange-newline">
 Step 3: Create a remote dockerhub repo called indraneel123456/food-recognition-app
+<br class="Apple-interchange-newline">
 Step 4 : Push The docker image to remote repo : docker push indraneel123456/food-recognition-app:latest
+<br class="Apple-interchange-newline">
 Step 5 : In EC2 Terminal Pull The Docker Image : docker pull indraneel123456/food-recognition-app:latest
+<br class="Apple-interchange-newline">
 Step 6: Run The Docker Container : docker run -d -p 5000:5000 --name food-recognition-backend indraneel123456/food-recognition-app:latest
+<br class="Apple-interchange-newline">
 
 EC2 Commands For Setting Up Docker :
+<br class="Apple-interchange-newline">
 Login To your Instance in your terminal: ssh -i "project1_part_2.pem" [ec2-user@ec2-3-131-213-236.us-east-2.compute.amazonaws.com](mailto:ec2-user@ec2-3-131-213-236.us-east-2.compute.amazonaws.com)
-
+<br class="Apple-interchange-newline">
 
 Step 2: EC2 System Updates: sudo yum update -y
+<br class="Apple-interchange-newline">
 Step 3 : Install Docker On EC2: sudo amazon-linux-extras install docker
+<br class="Apple-interchange-newline">
 Step 4: Start the Docker Service : sudo service docker start
+<br class="Apple-interchange-newline">
 Step 5: Add ec2 to user to docker group : sudo usermod -aG docker ec2-user
+<br class="Apple-interchange-newline">
 Step 6: exit
+<br class="Apple-interchange-newline">
 Step 7: Log Back In (Step:1)
+<br class="Apple-interchange-newline">
 Step 8: Login  to your Docker Account : docker login
+<br class="Apple-interchange-newline">
 Step 9: Pull Both frontend and backend images ( Step 5 in Docker Commands)
+<br class="Apple-interchange-newline">
 Step 10: Run both frontend and backend images (Step 6 in Docker Commands)
+<br class="Apple-interchange-newline">
 
 <img width="1279" alt="Docker_File" src="https://github.com/user-attachments/assets/0b2a924d-7693-4084-959b-e707d70a6c3a">
 
@@ -80,8 +98,5 @@ Step 10: Run both frontend and backend images (Step 6 in Docker Commands)
 <img width="1274" alt="EC2 Terminal FrontEnd Window - Part 2" src="https://github.com/user-attachments/assets/65c15973-d7e2-43f7-b7ab-84cf37637189">
 
 <img width="1280" alt="HTML Page Desktop View - Part 2 " src="https://github.com/user-attachments/assets/2b9e9a80-6769-48ad-9844-260ee5e29d35">
-
-Youtube video link
-Special issue 1 and 2 pdf
 
 
